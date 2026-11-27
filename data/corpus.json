@@ -1,0 +1,44 @@
+[
+  {
+    "id": "doc-knuckle-1",
+    "title": "Knuckle cracking and arthritis",
+    "source": "Joint health overview",
+    "text": "Habitual knuckle cracking has not been shown to cause arthritis. Reviews of observational studies report no clear association between cracking knuckles and osteoarthritis of the hand. The popping sound is produced by gas bubbles forming and collapsing in the synovial fluid, a process called cavitation."
+  },
+  {
+    "id": "doc-knuckle-2",
+    "title": "Knuckle cracking: what the evidence says",
+    "source": "Clinical evidence summary",
+    "text": "Some studies report that frequent knuckle cracking is associated with hand swelling or reduced grip strength, but the evidence is inconsistent. Authoritative clinical guidance generally treats knuckle cracking as a benign habit rather than a cause of joint disease. People with existing joint pain should seek medical advice rather than relying on the habit as a treatment."
+  },
+  {
+    "id": "doc-coimbatore-1",
+    "title": "Coimbatore",
+    "source": "Geography reference",
+    "text": "Coimbatore is a major city in the western part of Tamil Nadu, India, near the Western Ghats. It is widely known as the Manchester of South India because of its large textile industry. The city is also a hub for engineering, education, and manufacturing."
+  },
+  {
+    "id": "doc-tamilnadu-1",
+    "title": "Tamil Nadu",
+    "source": "Geography reference",
+    "text": "Tamil Nadu is a state in southern India with Chennai as its capital. It has a long coastline along the Bay of Bengal and the Indian Ocean. Tamil is the official language, and the state is known for its temples, classical arts, and industrial corridors."
+  },
+  {
+    "id": "doc-gemini-1",
+    "title": "Gemini model family",
+    "source": "Model reference",
+    "text": "Gemini is a family of multimodal language models developed by Google DeepMind. The models are designed to process text, images, audio, and video. Gemini is served through Google Cloud and through model routers such as OpenRouter under Google model identifiers."
+  },
+  {
+    "id": "doc-grok-1",
+    "title": "Grok models",
+    "source": "Model reference",
+    "text": "Grok is a family of conversational language models developed by xAI. Earlier versions were integrated with the X platform, while later versions are offered through APIs and model routers. Model identifiers change frequently, so applications should treat them as configuration rather than hardcoded constants."
+  },
+  {
+    "id": "doc-gpt-1",
+    "title": "GPT models",
+    "source": "Model reference",
+    "text": "GPT is a series of large language models developed by OpenAI. GPT models are widely used for reasoning, summarization, code generation, and tool use. They are available directly from OpenAI and through third-party model routers such as OpenRouter."
+  }
+]
